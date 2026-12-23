@@ -170,3 +170,8 @@ def test_a_failed_encoding_leaves_nothing_behind(fake, monkeypatch):
     with pytest.raises(engine.EngineError):
         engine.voice_state('small', voices.by_id(voices.CLONE), clip)
     assert not [p for p in (engine.model_dir('small') / 'voices' / 'clones').iterdir()]
+
+
+def test_haiku_runs_on_one_thread(monkeypatch):
+    monkeypatch.setattr(sys, 'platform', 'haiku1')
+    assert engine._child_env(1)['RAYON_NUM_THREADS'] == '1'

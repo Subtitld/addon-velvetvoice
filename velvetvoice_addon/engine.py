@@ -143,6 +143,10 @@ def _child_env(seed: int) -> dict:
     # Without it the binary takes four threads, which upstream measured fastest
     # for a model this small.
     env.pop('RAYON_NUM_THREADS', None)
+    if sys.platform.startswith('haiku'):
+        # Waking threads costs more there than they save: encoding a clip took
+        # 4.8 s on one thread, 16 s on two and over 25 s on four.
+        env['RAYON_NUM_THREADS'] = '1'
     return env
 
 
