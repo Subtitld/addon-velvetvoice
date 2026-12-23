@@ -1,0 +1,408 @@
+{
+  "manifest_version": 1,
+  "id": "velvetvoice",
+  "version": "26.12.1",
+  "display_name": "VelvetVoice (offline, voice clone, English)",
+  "summary": "VelvetVoice speaks English at 24 kHz in the speaker's own voice, cloned from a few seconds of the video, or in one of 52 ready-made voices. Small and fast: runs on the CPU, several times faster than real time; the 278 MB model downloads on the first line.",
+  "author": "Subtitld",
+  "homepage": "https://github.com/Subtitld/addon-velvetvoice",
+  "license": "Apache-2.0 (add-on, VelvetVoice code); MIT (pocket-tts); CC-BY-4.0 (weights, library voices)",
+  "executable": "bin/velvetvoice-addon",
+  "protocol": 1,
+  "startup_timeout_sec": 30,
+  "platforms": [
+    "linux",
+    "macos",
+    "windows",
+    "haiku"
+  ],
+  "haiku_packages": [
+    "python3.14"
+  ],
+  "tasks": [
+    "tts.synthesize"
+  ],
+  "compute": "cpu",
+  "voice_clone": true,
+  "languages": [
+    "en"
+  ],
+  "voices": [
+    {
+      "id": "alba",
+      "language": "en",
+      "display_name": "Alba (woman, casual)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "anna",
+      "language": "en",
+      "display_name": "Anna (woman, British)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "azelma",
+      "language": "en",
+      "display_name": "Azelma (woman, Canadian)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "caro_davy",
+      "language": "en",
+      "display_name": "Caro (woman, audiobook reader)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "eponine",
+      "language": "en",
+      "display_name": "Eponine (woman, Scottish)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "estelle",
+      "language": "en",
+      "display_name": "Estelle (woman, French)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "eve",
+      "language": "en",
+      "display_name": "Eve (woman, American)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "fantine",
+      "language": "en",
+      "display_name": "Fantine (woman, British)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "jane",
+      "language": "en",
+      "display_name": "Jane (woman, American)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lola",
+      "language": "en",
+      "display_name": "Lola (woman, Spanish)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "mary",
+      "language": "en",
+      "display_name": "Mary (woman, American)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "vera",
+      "language": "en",
+      "display_name": "Vera (woman, British)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "bill_boerst",
+      "language": "en",
+      "display_name": "Bill (man, audiobook reader)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "charles",
+      "language": "en",
+      "display_name": "Charles (man, British)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "daan",
+      "language": "en",
+      "display_name": "Daan (man, Dutch)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "george",
+      "language": "en",
+      "display_name": "George (man, American)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "giovanni",
+      "language": "en",
+      "display_name": "Giovanni (man, Italian)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "javert",
+      "language": "en",
+      "display_name": "Javert (man, deep)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "marius",
+      "language": "en",
+      "display_name": "Marius (man, soft)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "michael",
+      "language": "en",
+      "display_name": "Michael (man, American)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "paul",
+      "language": "en",
+      "display_name": "Paul (man, British)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "peter_yearsley",
+      "language": "en",
+      "display_name": "Peter (man, audiobook reader)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "stuart_bell",
+      "language": "en",
+      "display_name": "Stuart (man, audiobook reader)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_bright_aussie_hostess",
+      "language": "en",
+      "display_name": "Bright Aussie Hostess (woman, late 20s to late 30s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_bright_synthetic_navigator",
+      "language": "en",
+      "display_name": "Bright Synthetic Navigator (woman, early to mid 20s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_ethereal_melancholic_storyteller",
+      "language": "en",
+      "display_name": "Ethereal Melancholic Storyteller (woman, late 20s to early 40s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_nasal_pulse_logic_ai",
+      "language": "en",
+      "display_name": "Nasal Pulse-Logic AI (woman, early 20s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_bright_academic_visionary",
+      "language": "en",
+      "display_name": "Bright Academic Visionary (woman, early to mid-20s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_ethereal_whisper_storyteller",
+      "language": "en",
+      "display_name": "Ethereal Whisper Storyteller (woman, early 20s to 30s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_poetic_chronicler",
+      "language": "en",
+      "display_name": "Poetic Chronicler (woman, mid-30s to 40s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_breathy_ethereal_narrator",
+      "language": "en",
+      "display_name": "Breathy Ethereal Narrator (woman, young adult (25-35))",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_warm_british_broadcaster",
+      "language": "en",
+      "display_name": "Warm British Broadcaster (woman, late 20s to early 30s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_earnest_australian_strategist",
+      "language": "en",
+      "display_name": "Earnest Australian Strategist (woman, mid-20s to early 30s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_velvet_ethereal_sage",
+      "language": "en",
+      "display_name": "Velvet Ethereal Sage (woman, early 30s to 40s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_articulate_scholarly_presenter",
+      "language": "en",
+      "display_name": "Articulate Scholarly Presenter (woman, late 20s to early 30s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_crystalline_astral_navigator",
+      "language": "en",
+      "display_name": "Crystalline Astral Navigator (woman, late teens to early 20s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_velvet_ai_narrator",
+      "language": "en",
+      "display_name": "Velvet AI Narrator (woman, late 20s to mid 30s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_reflective_young_contemporary",
+      "language": "en",
+      "display_name": "Reflective Young Contemporary (man, early to mid-20s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_the_lucid_astrophysicist",
+      "language": "en",
+      "display_name": "The Lucid Astrophysicist (man, mid-30s to early 40s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_refined_veteran_chronicler",
+      "language": "en",
+      "display_name": "Refined Veteran Chronicler (man, late 40s to 50s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_resonant_bass_storyteller",
+      "language": "en",
+      "display_name": "Resonant Bass Storyteller (man, late 50s to 70s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_compassionate_mentor_peer",
+      "language": "en",
+      "display_name": "Compassionate Mentor-Peer (man, late 20s to mid 30s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_articulate_modern_analyst",
+      "language": "en",
+      "display_name": "Articulate Modern Analyst (man, mid 30s to early 40s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_solemn_teutonic_chronicler",
+      "language": "en",
+      "display_name": "Solemn Teutonic Chronicler (man, 45 to 55)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_enthusiastic_gamer_fanboy",
+      "language": "en",
+      "display_name": "Enthusiastic Gamer Fanboy (man, early to mid-20s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_resonant_youthful_hero",
+      "language": "en",
+      "display_name": "Resonant Youthful Hero (man, late teens to early 20s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_velvet_cinematic_baritone",
+      "language": "en",
+      "display_name": "Velvet Cinematic Baritone (man, 50s to early 60s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_focused_artisan_chef",
+      "language": "en",
+      "display_name": "Focused Artisan Chef (man, early 30s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_grit_wash_baritone",
+      "language": "en",
+      "display_name": "Grit-Wash Baritone (man, late 50s to 70s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_pragmatic_resource_provider",
+      "language": "en",
+      "display_name": "Pragmatic Resource Provider (man, late 30s to 40s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_gravelly_veteran_chronicler",
+      "language": "en",
+      "display_name": "Gravelly Veteran Chronicler (man, late 40s to 60s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "lib_world_weary_chronicler",
+      "language": "en",
+      "display_name": "World-Weary Chronicler (man, late 40s to early 60s)",
+      "sample_rate": 24000
+    },
+    {
+      "id": "velvet-clone",
+      "language": "en",
+      "display_name": "Speaker's own voice (cloned from the video)",
+      "sample_rate": 24000,
+      "requires": [
+        "voice_ref_audio"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "small",
+      "display_name": "VelvetVoice small (18M parameters)",
+      "language": "en",
+      "repo": "YatharthS/VelvetVoice",
+      "license": "CC-BY-4.0",
+      "bundled": false,
+      "default": true
+    },
+    {
+      "id": "mini",
+      "display_name": "VelvetVoice mini (7M parameters)",
+      "language": "en",
+      "repo": "YatharthS/VelvetVoice",
+      "license": "CC-BY-4.0",
+      "bundled": false,
+      "default": false
+    }
+  ],
+  "disk_required_mb": 550,
+  "ram_required_mb": 1024,
+  "config_schema": {
+    "fields": [
+      {
+        "key": "model",
+        "type": "select",
+        "label": "Model",
+        "default": "small",
+        "options": [
+          {
+            "value": "small",
+            "label": "Small: VelvetVoice's default, 278 MB download"
+          },
+          {
+            "value": "mini",
+            "label": "Mini: a smaller model, 151 MB download"
+          }
+        ]
+      },
+      {
+        "key": "quantize",
+        "type": "bool",
+        "default": false,
+        "label": "Use less memory",
+        "help": "Runs the model with 8-bit weights: less memory, with a small loss of quality."
+      },
+      {
+        "key": "voice_ref_audio",
+        "type": "file",
+        "label": "Fallback reference clip",
+        "help": "Cloned by the speaker's own voice when Subtitld has no clip of the speaker to send: 3 to 12 seconds of one person speaking, WAV."
+      }
+    ]
+  }
+}

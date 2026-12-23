@@ -1,0 +1,28 @@
+{
+ "upstream": {
+  "pocket_tts": "v4.0.0",
+  "velvetvoice_code": "c51832b2148317a2253e20e044ee42f478b8e2c8"
+ },
+ "repo": "YatharthS/VelvetVoice",
+ "flow_gain": 1.1,
+ "models": {
+  "small": {
+   "config": "# VelvetVoice small: Pocket TTS english_18m_2026-10 with voice cloning, flow gain 1.1 baked in.\n\nweights_path: {weights}\ndefault_temperature: 0.3\n# Replace characters that are absent from the training data.\nreplace_characters:\n  '–': ','\n  '—': ','\n  '’': \"'\"\n  '‘': \"'\"\n\nflow_lm:\n  insert_bos_before_voice: true\n  dtype: float32\n  flow:\n    depth: 4\n    dim: 192\n    type: drifting\n  transformer:\n    d_model: 512\n    hidden_scale: 1\n    max_period: 10000\n    num_heads: 8\n    num_layers: 8\n    attn_dim: null\n    num_kv_heads: null\n  lookup_table:\n    dim: 512\n    n_bins: 4000\n    tokenizer: sentencepiece\n    tokenizer_path: {tokenizer}\n    rank: null\n  z_dim: 64\nmimi:\n  dtype: float32\n  sample_rate: 24000\n  inner_dim: 32\n  outer_dim: 128\n  channels: 1\n  frame_rate: 12.5\n  seanet:\n    dimension: 512\n    channels: 1\n    n_filters: 64\n    n_residual_layers: 1\n    ratios:\n    - 6\n    - 5\n    - 4\n    kernel_size: 7\n    residual_kernel_size: 3\n    last_kernel_size: 3\n    dilation_base: 2\n    pad_mode: constant\n    compress: 2\n  transformer:\n    d_model: 512\n    num_heads: 8\n    num_layers: 2\n    layer_scale: 0.01\n    context: 250\n    dim_feedforward: 2048\n    input_dimension: 512\n    output_dimensions:\n    - 512\n  quantizer:\n    dimension: 32\n    output_dimension: 128\n  decoder_seanet:\n    dimension: 128\n    channels: 1\n    n_filters: 32\n    n_residual_layers: 1\n    ratios:\n    - 6\n    - 5\n    - 4\n    kernel_size: 3\n    residual_kernel_size: 3\n    last_kernel_size: 3\n    dilation_base: 2\n    pad_mode: constant\n    compress: 2\n  decoder_transformer:\n    d_model: 128\n    num_heads: 4\n    num_layers: 12\n    layer_scale: 0.01\n    context: 50\n    dim_feedforward: 384\n    input_dimension: 128\n    output_dimensions:\n    - 128\ndefault_eos_threshold: -1.0\n",
+   "bundle": {
+    "path": "tts_backbone/velvet_small.pt",
+    "revision": "6f00ac82c9e6035f69c069e7031ad3013116f39a",
+    "size": 278377469,
+    "sha256": "3c78da91e0905255b636d37ebad48955c543c8d163fd673e9404294e344c209c"
+   }
+  },
+  "mini": {
+   "config": "# VelvetVoice mini: Pocket TTS english_7m_2026-10 with voice cloning, flow gain 1.1 baked in.\n\nweights_path: {weights}\ndefault_temperature: 0.3\n# Replace characters that are absent from the training data.\nreplace_characters:\n  '–': ','\n  '—': ','\n  '’': \"'\"\n  '‘': \"'\"\n\nflow_lm:\n  insert_bos_before_voice: true\n  dtype: float32\n  flow:\n    depth: 4\n    dim: 192\n    type: drifting\n  transformer:\n    d_model: 224\n    hidden_scale: 1\n    max_period: 10000\n    num_heads: 8\n    num_layers: 8\n    attn_dim: 512\n    num_kv_heads: 2\n  lookup_table:\n    dim: 224\n    n_bins: 4000\n    tokenizer: sentencepiece\n    tokenizer_path: {tokenizer}\n    rank: 64\n  z_dim: 64\nmimi:\n  dtype: float32\n  sample_rate: 24000\n  inner_dim: 32\n  outer_dim: 128\n  channels: 1\n  frame_rate: 12.5\n  seanet:\n    dimension: 512\n    channels: 1\n    n_filters: 64\n    n_residual_layers: 1\n    ratios:\n    - 6\n    - 5\n    - 4\n    kernel_size: 7\n    residual_kernel_size: 3\n    last_kernel_size: 3\n    dilation_base: 2\n    pad_mode: constant\n    compress: 2\n  transformer:\n    d_model: 512\n    num_heads: 8\n    num_layers: 2\n    layer_scale: 0.01\n    context: 250\n    dim_feedforward: 2048\n    input_dimension: 512\n    output_dimensions:\n    - 512\n  quantizer:\n    dimension: 32\n    output_dimension: 128\n  decoder_seanet:\n    dimension: 128\n    channels: 1\n    n_filters: 32\n    n_residual_layers: 1\n    ratios:\n    - 6\n    - 5\n    - 4\n    kernel_size: 3\n    residual_kernel_size: 3\n    last_kernel_size: 3\n    dilation_base: 2\n    pad_mode: constant\n    compress: 2\n  decoder_transformer:\n    d_model: 128\n    num_heads: 4\n    num_layers: 12\n    layer_scale: 0.01\n    context: 50\n    dim_feedforward: 384\n    input_dimension: 128\n    output_dimensions:\n    - 128\ndefault_eos_threshold: -1.0\n",
+   "bundle": {
+    "path": "tts_backbone/velvet_mini.pt",
+    "revision": "6f00ac82c9e6035f69c069e7031ad3013116f39a",
+    "size": 150653038,
+    "sha256": "53ac0b243cb1f638daf0e6d94bd60a1629af282eeb9c593175186dc12c85f73e"
+   }
+  }
+ }
+}

@@ -1,0 +1,234 @@
+[
+ {
+  "id": "lib_bright_aussie_hostess",
+  "name": "Bright Aussie Hostess",
+  "woman": true,
+  "age": "Late 20s to late 30s",
+  "source_id": "emolia_c2851",
+  "description": "**Bright Aussie Hostess** (Female, Late 20s to late 30s): A warm, articulate, and enthusiastic voice with a clear australian lilt, perfect for hosting and public speaking, featuring a mid-to-high soprano with a clear, resonant head-voice quality. Its uplifting, encouraging, and professionally polished with a baseline of sincere appreciation delivery works best for roles like Kind-hearted Royal Herald, Helpful Ship AI, The Unsuspecting News Anchor."
+ },
+ {
+  "id": "lib_bright_synthetic_navigator",
+  "name": "Bright Synthetic Navigator",
+  "woman": true,
+  "age": "Early to Mid 20s",
+  "source_id": "k50_age2_bg1",
+  "description": "**Bright Synthetic Navigator** (Female, Early to Mid 20s): A crystal-clear, high-frequency voice with a polished, effortless resonance, featuring a high-pitched feminine register with bright, forward resonance and effortless delivery. Its poised, calm, and informative; maintains a steady, polite energy across technical and narrative delivery delivery works best for roles like Elven Scribe, Ship AI, The Uncanny Doll."
+ },
+ {
+  "id": "lib_ethereal_melancholic_storyteller",
+  "name": "Ethereal Melancholic Storyteller",
+  "woman": true,
+  "age": "Late 20s to Early 40s",
+  "source_id": "mediathek_0048",
+  "description": "**Ethereal Melancholic Storyteller** (Female, Late 20s to Early 40s): A soft, breathy female voice with a haunting, melancholic undertone and intimate delivery, featuring a mid-range contralto with a soft, breathy delivery and gentle downward inflections. Its serene and melancholic, conveying a sense of historical weight and quiet longing delivery works best for roles like Elf Queen or Ancient Spirit, Sentient Archives AI, Ghostly Narrator."
+ },
+ {
+  "id": "lib_nasal_pulse_logic_ai",
+  "name": "Nasal Pulse-Logic AI",
+  "woman": true,
+  "age": "Early 20s",
+  "source_id": "k559_age1_bg1",
+  "description": "**Nasal Pulse-Logic AI** (Female, Early 20s): A high-pitched, rapid-fire voice with a rhythmic, mechanical precision and a bright, nasal resonance, featuring a high soprano with a bright, nasal, and forward-resonant quality. Its neutral, informative, and efficient; lacks significant emotional inflection, maintaining a steady, logical baseline delivery works best for roles like Crystalline Sprite, Advanced Logistics AI, Hyper-articulate Porcelain Doll."
+ },
+ {
+  "id": "lib_bright_academic_visionary",
+  "name": "Bright Academic Visionary",
+  "woman": true,
+  "age": "Early to mid-20s",
+  "source_id": "emolia_c0066",
+  "description": "**Bright Academic Visionary** (Female, Early to mid-20s): A youthful, articulate voice brimming with intellectual curiosity and professional optimism, featuring a mid-range soprano with a clear, resonant head-voice quality. Its primarily neutral and professional, with an underlying sense of enthusiasm and wonder delivery works best for roles like Young Scholar, Interstellar Diplomat, True Crime Researcher."
+ },
+ {
+  "id": "lib_ethereal_whisper_storyteller",
+  "name": "Ethereal Whisper Storyteller",
+  "woman": true,
+  "age": "Early 20s to 30s",
+  "source_id": "anime_212",
+  "description": "**Ethereal Whisper Storyteller** (Female, Early 20s to 30s): A delicate, breathy voice that wraps around the listener like a soft mist, featuring a high soprano with an extremely airy, whispered delivery. Its calm, serene, and mysterious; limited in volume but deeply emotive in its intimacy delivery works best for roles like Forest Spirit or Ethereal Guide, Empathetic AI Interface, Ghostly Presence."
+ },
+ {
+  "id": "lib_poetic_chronicler",
+  "name": "Poetic Chronicler",
+  "woman": true,
+  "age": "Mid-30s to 40s",
+  "source_id": "refvoice_0191",
+  "description": "**Poetic Chronicler** (Female, Mid-30s to 40s): A soft, measured voice that carries the weight of history with a calm, airy elegance, featuring a mid-range female voice with a soft, resonant quality and gentle downward inflections. Its serene, melancholic, and contemplative delivery works best for roles like Elven Archivist, Ship's AI System, Ghostly Narrator."
+ },
+ {
+  "id": "lib_breathy_ethereal_narrator",
+  "name": "Breathy Ethereal Narrator",
+  "woman": true,
+  "age": "Young Adult (25-35)",
+  "source_id": "refvoice_0092",
+  "description": "**Breathy Ethereal Narrator** (Female, Young Adult (25-35)): A delicate and whisper-thin voice that carries an air of ancient mystery and quiet contemplation, featuring a mid-high soprano with a light, breathy quality and a gentle, flat melodic contour. Its calm, serene, and slightly melancholic, maintaining a narrow, controlled emotional baseline delivery works best for roles like The Lost Ghost of the Tower, Sentient Library Interface, The Unseen Guardian."
+ },
+ {
+  "id": "lib_warm_british_broadcaster",
+  "name": "Warm British Broadcaster",
+  "woman": true,
+  "age": "Late 20s to early 30s",
+  "source_id": "emolia_c0881",
+  "description": "**Warm British Broadcaster** (Female, Late 20s to early 30s): A bright and welcoming voice with a polished, professional cadence that feels both intimate and authoritative, featuring a mid-range alto with bright, forward placement and gentle resonance. Its warm, enthusiastic, and approachable; transitions easily from professional informative to friendly conversational delivery works best for roles like Helpful Archivist, Luxury Starship AI, Polished Wellness Retreat Manager."
+ },
+ {
+  "id": "lib_earnest_australian_strategist",
+  "name": "Earnest Australian Strategist",
+  "woman": true,
+  "age": "Mid-20s to Early 30s",
+  "source_id": "emolia_c2675",
+  "description": "**Earnest Australian Strategist** (Female, Mid-20s to Early 30s): A bright, youthful voice with a grounded australian lilt and a sense of urgent pragmatism, featuring a medium-high soprano with a clear, bright resonance and melodic australian upward inflections. Its confident and instructional, ranging from calm advice to urgent preparation delivery works best for roles like Vanguard Scout, Navigation Officer, Witness to a Disappearance."
+ },
+ {
+  "id": "lib_velvet_ethereal_sage",
+  "name": "Velvet Ethereal Sage",
+  "woman": true,
+  "age": "Early 30s to 40s",
+  "source_id": "k102_age2_bg1",
+  "description": "**Velvet Ethereal Sage** (Female, Early 30s to 40s): A voice like moonlit silk, carrying the weight of ages with effortless grace, featuring a high soprano register with a warm, mid-range resonance and steady, melodic inflections. Its primarily serene and contemplative, with an underlying warmth that suggests empathy and hidden knowledge delivery works best for roles like High Elf Queen or Ancient Forest Spirit, Advanced AI Counselor or Galactic Archivist, Enigmatic Medium or Ghostly Guide."
+ },
+ {
+  "id": "lib_articulate_scholarly_presenter",
+  "name": "Articulate Scholarly Presenter",
+  "woman": true,
+  "age": "Late 20s to early 30s",
+  "source_id": "emolia_c2523",
+  "description": "**Articulate Scholarly Presenter** (Female, Late 20s to early 30s): A bright, professional voice with a melodic spanish-accented lilt, perfect for academic and technical instruction, featuring a mid-range soprano with melodic, rhythmic inflections and clear articulation. Its calm, focused, and intellectually engaged with a consistent baseline of professional warmth delivery works best for roles like Elven Cartographer, Exoplanet Researcher, Museum Curator."
+ },
+ {
+  "id": "lib_crystalline_astral_navigator",
+  "name": "Crystalline Astral Navigator",
+  "woman": true,
+  "age": "Late Teens to Early 20s",
+  "source_id": "k508_age1_bg1",
+  "description": "**Crystalline Astral Navigator** (Female, Late Teens to Early 20s): A bright, high-register voice that radiates youthful precision and effortless clarity, featuring a high soprano with bright, bell-like resonance and sharp, clean consonants. Its calm, analytical, and optimistic, with a steady, unflappable baseline delivery works best for roles like Ethereal Sprite, Advanced AI Interface, The Unsettlingly Perfect Doll."
+ },
+ {
+  "id": "lib_velvet_ai_narrator",
+  "name": "Velvet AI Narrator",
+  "woman": true,
+  "age": "Late 20s to Mid 30s",
+  "source_id": "k445_age2_bg1",
+  "description": "**Velvet AI Narrator** (Female, Late 20s to Mid 30s): A soothingly precise and warm voice that balances professional efficiency with a comforting, melodic cadence, featuring a mid-range soprano with a light, airy quality and consistent, resonant breath support. Its primarily calm, helpful, and slightly detached, maintaining a pleasant neutrality that feels both safe and sophisticated delivery works best for roles like Elven Archivist, Advanced Ship AI, The Uncanny Caretaker."
+ },
+ {
+  "id": "lib_reflective_young_contemporary",
+  "name": "Reflective Young Contemporary",
+  "woman": false,
+  "age": "Early to mid-20s",
+  "source_id": "emolia_c1435",
+  "description": "**Reflective Young Contemporary** (Male, Early to mid-20s): A thoughtful, slightly weary youthful voice with a smooth and articulate delivery, featuring a mid-tenor with clear, youthful resonance and a bright tonal quality. Its calm and reflective baseline with the capacity for subtle sarcasm, resignation, or sincere vulnerability delivery works best for roles like Disillusioned Prince, Tech Specialist, The Observant Witness."
+ },
+ {
+  "id": "lib_the_lucid_astrophysicist",
+  "name": "The Lucid Astrophysicist",
+  "woman": false,
+  "age": "Mid-30s to early 40s",
+  "source_id": "emolia_c0941",
+  "description": "**The Lucid Astrophysicist** (Male, Mid-30s to early 40s): A steady, intellectual voice that breaks down complex phenomena with calm authority, featuring a mid-baritone with a stable, resonant chest-voice foundation and clear projection. Its primarily neutral and analytical, with a subtle undercurrent of intellectual excitement and curiosity delivery works best for roles like Arcane Scholar, Chief Science Officer, Forensic Pathologist."
+ },
+ {
+  "id": "lib_refined_veteran_chronicler",
+  "name": "Refined Veteran Chronicler",
+  "woman": false,
+  "age": "Late 40s to 50s",
+  "source_id": "refvoice_0622",
+  "description": "**Refined Veteran Chronicler** (Male, Late 40s to 50s): A steady, authoritative voice that carries the weight of history and the poise of a seasoned narrator, featuring a mid-low baritone with a steady, grounded resonance. Its primarily calm and stoic, with a hint of melancholy or reverence for the past delivery works best for roles like Retired Knight-turned-Scholar, AI Archivist or High-Ranking Governor, Local Historian."
+ },
+ {
+  "id": "lib_resonant_bass_storyteller",
+  "name": "Resonant Bass Storyteller",
+  "woman": false,
+  "age": "Late 50s to 70s",
+  "source_id": "mediathek_0369",
+  "description": "**Resonant Bass Storyteller** (Male, Late 50s to 70s): A profound, cavernous voice that carries the weight of centuries-old legends with a gentle, breathy intimacy, featuring a low bass-baritone with a resonant, breathy quality and steady downward inflections. Its solemn, weary, and contemplative; a baseline of quiet gravitas with a hint of nostalgic sorrow delivery works best for roles like The Last Dragon Knight, Ancient AI Core, The Reclusive Groundskeeper."
+ },
+ {
+  "id": "lib_compassionate_mentor_peer",
+  "name": "Compassionate Mentor-Peer",
+  "woman": false,
+  "age": "Late 20s to Mid 30s",
+  "source_id": "emolia_c2853",
+  "description": "**Compassionate Mentor-Peer** (Male, Late 20s to Mid 30s): A gentle, grounding voice that balances contemporary urban warmth with sincere emotional depth, featuring a mid-range baritone with a soft, conversational delivery. Its calm, encouraging, and deeply empathetic; stays within a grounded, supportive baseline delivery works best for roles like The Reluctant Guide, Ship's Humanist AI, The Empathetic Survivor."
+ },
+ {
+  "id": "lib_articulate_modern_analyst",
+  "name": "Articulate Modern Analyst",
+  "woman": false,
+  "age": "Mid 30s to early 40s",
+  "source_id": "emolia_c1694",
+  "description": "**Articulate Modern Analyst** (Male, Mid 30s to early 40s): A clear, informative baritone with a crisp, analytical edge and professional poise, featuring a mid-range baritone with clear, crisp enunciation and neutral resonance. Its primarily informative and neutral, with a baseline of intellectual engagement and professional authority delivery works best for roles like Court Chronicler, Systems Analyst, True Crime Podcaster."
+ },
+ {
+  "id": "lib_solemn_teutonic_chronicler",
+  "name": "Solemn Teutonic Chronicler",
+  "woman": false,
+  "age": "45 to 55",
+  "source_id": "mediathek_0003",
+  "description": "**Solemn Teutonic Chronicler** (Male, 45 to 55): A measured, authoritative voice that carries the weight of forgotten legends, featuring a mid-range baritone with a steady, grounded delivery and minimal pitch fluctuation. Its primarily solemn and nostalgic, maintaining a calm, objective baseline with subtle shifts toward melancholy delivery works best for roles like The Last Archivist, Ancient AI Core, Village Historian."
+ },
+ {
+  "id": "lib_enthusiastic_gamer_fanboy",
+  "name": "Enthusiastic Gamer Fanboy",
+  "woman": false,
+  "age": "Early to mid-20s",
+  "source_id": "emolia_c0565",
+  "description": "**Enthusiastic Gamer Fanboy** (Male, Early to mid-20s): A high-energy, youthful voice brimming with genuine admiration and informal charm, featuring a high tenor with light, breathy resonance and frequent upward inflections. Its predominantly joyful and admiring; ranges from soft awe to excited, rapid-paced babbling delivery works best for roles like Youthful Apprentice, Tech-Obsessed Deckhand, Helpful Witness."
+ },
+ {
+  "id": "lib_resonant_youthful_hero",
+  "name": "Resonant Youthful Hero",
+  "woman": false,
+  "age": "Late teens to early 20s",
+  "source_id": "k314_age1_bg1",
+  "description": "**Resonant Youthful Hero** (Male, Late teens to early 20s): A clean, rhythmic tenor with a cinematic resonance and polished clarity, featuring a mid-range tenor with a smooth, even flow and minimal breathiness. Its maintains a calm and steady baseline with a subtle capacity for energetic surges or somber darkening delivery works best for roles like Aspiring Mage or Royal Squire, Advanced AI Interface or Junior Tactical Officer, The Observant Student."
+ },
+ {
+  "id": "lib_velvet_cinematic_baritone",
+  "name": "Velvet Cinematic Baritone",
+  "woman": false,
+  "age": "50s to early 60s",
+  "source_id": "k165_age3_bg1",
+  "description": "**Velvet Cinematic Baritone** (Male, 50s to early 60s): A deep, resonant voice that envelops the listener with an atmosphere of profound calm and cinematic authority, featuring a deep bass-baritone with rich chest resonance and smooth, rounded vowels. Its a baseline of serene confidence and steady authority, capable of conveying deep empathy or stoic resilience delivery works best for roles like Ancient Guardian or Dragon, Advanced AI Mainframe, The Reclusive Librarian."
+ },
+ {
+  "id": "lib_focused_artisan_chef",
+  "name": "Focused Artisan Chef",
+  "woman": false,
+  "age": "Early 30s",
+  "source_id": "emolia_c1703",
+  "description": "**Focused Artisan Chef** (Male, Early 30s): A determined and professional voice with a grounded, creative intensity, featuring a mid-range baritone with clear articulation and steady, thoughtful inflections. Its focused and analytical with a baseline of professional urgency and a hint of creative frustration delivery works best for roles like Young Alchemist, Starship Engineer, Forensic Investigator."
+ },
+ {
+  "id": "lib_grit_wash_baritone",
+  "name": "Grit-Wash Baritone",
+  "woman": false,
+  "age": "Late 50s to 70s",
+  "source_id": "k558_age4_bg1",
+  "description": "**Grit-Wash Baritone** (Male, Late 50s to 70s): A voice forged in smoke and stone, carrying the weight of a thousand weary commands, featuring a deep bass-baritone with heavy vocal fry and guttural resonance. Its primarily cynical and authoritative; ranges from cold professionalism to simmering, gravelly menace delivery works best for roles like Ancient Orc Warlord, Cynical Deep-Space Salvager, The Keeper of the Forbidden Crypt."
+ },
+ {
+  "id": "lib_pragmatic_resource_provider",
+  "name": "Pragmatic Resource Provider",
+  "woman": false,
+  "age": "Late 30s to 40s",
+  "source_id": "emolia_c2065",
+  "description": "**Pragmatic Resource Provider** (Male, Late 30s to 40s): A clear, informative baritone with an earnest and helpful quality, featuring a mid-range baritone with clear articulation and conversational flow. Its practical, optimistic, and consistently reassuring delivery works best for roles like Village Merchant, Colony Logistics Officer, Pragmatic Survivor."
+ },
+ {
+  "id": "lib_gravelly_veteran_chronicler",
+  "name": "Gravelly Veteran Chronicler",
+  "woman": false,
+  "age": "Late 40s to 60s",
+  "source_id": "refvoice_0621",
+  "description": "**Gravelly Veteran Chronicler** (Male, Late 40s to 60s): A deep, resonant baritone that carries the weight of history and the weariness of long journeys, featuring a low baritone with a resonant, steady delivery and downward inflections. Its solemn, reflective, and authoritative, with a hint of underlying melancholy delivery works best for roles like Retired Knight or Village Elder, Grizzled Starship Engineer, Cold Case Detective."
+ },
+ {
+  "id": "lib_world_weary_chronicler",
+  "name": "World-Weary Chronicler",
+  "woman": false,
+  "age": "Late 40s to early 60s",
+  "source_id": "refvoice_0442",
+  "description": "**World-Weary Chronicler** (Male, Late 40s to early 60s): A resonant, somber voice that carries the weight of history and forgotten legends, featuring a low-mid baritone with steady, resonant downward inflections. Its solemn, nostalgic, and quietly authoritative baseline delivery works best for roles like Fallen King or Elder Knight, AI Archivist of a dead civilization, Local Historian."
+ }
+]
